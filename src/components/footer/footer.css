@@ -1,0 +1,40 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding-bottom: 3px;
+  font-size: 0.9em;
+  font-family:  Arial, "Times New Roman", serif, sans-serif;
+}
+.footer p {
+  color: white;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  padding: 3px 0;
+}
+.link {
+  text-decoration: underline;
+  transition: 0.3s;
+  color: white;
+}
+.link:hover {
+  color:#e3d9ff;
+  text-decoration: underline;
+}
+.link:active {
+  color: #8bffff;
+  transform: scale(0.95);
+}
+@media (max-width: 480px) {
+  .footer {
+    font-size: 0.8em;
+  }
+  .link {
+    display: block;
+  }
+}

@@ -1,0 +1,7 @@
+
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: clamp(6px, 2vw, 12px);
+    padding: clamp(5px, 2vw, 10px);
+}
