@@ -41,12 +41,12 @@ It provides a user-friendly interface and mimics the behavior of a real calculat
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Your-repository-name
+   git clone https://github.com/Mehdi-Sh20/react-calculator-app.git
    ```
 
 2. Navigate to the project folder
     ```bash
-    cd Project-name
+    cd react-calculator-app
     ```
 
 3. Install dependencies
