@@ -61,6 +61,8 @@ It provides a user-friendly interface and mimics the behavior of a real calculat
 
 5. Open the app in your browser
 
+   http://localhost:5173
+   
 ---
 
 ### 🔹 Folder Structure / File Overview
@@ -118,7 +120,7 @@ Example:
 ---
 ![Desktop Calculator Method](src/assets/screenshots/desktop-calculator-method.jpg)
 ---
-![Calculation Response](src/assets/screenshots/desktop-calculator-division-zero-result.jpg)
+![Division by Zero Result](src/assets/screenshots/desktop-calculator-division-zero-result.jpg)
 ---
 #### Responsive Views
 
