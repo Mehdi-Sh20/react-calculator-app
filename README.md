@@ -44,7 +44,7 @@ It provides a user-friendly interface and mimics the behavior of a real calculat
    git clone https://github.com/Mehdi-Sh20/react-calculator-app.git
    ```
 
-2. Navigate to the project folder
+2. Navigate to the project directory
     ```bash
     cd react-calculator-app
     ```
@@ -104,6 +104,7 @@ calculator-app/
     - Pressing a number starts a new calculation.
     - Pressing an operator continues from the result.
 
+---
 
 ### 🔹 Behavior
 
