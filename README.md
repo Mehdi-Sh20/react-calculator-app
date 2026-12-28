@@ -62,7 +62,7 @@ It provides a user-friendly interface and mimics the behavior of a real calculat
 5. Open the app in your browser
 
    http://localhost:5173
-   
+
 ---
 
 ### 🔹 Folder Structure / File Overview
@@ -89,6 +89,8 @@ calculator-app/
 ├── index.html
 └── README.md
 ```
+
+---
 
 ### ⚙️ How It Works
 
